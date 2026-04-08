@@ -113,7 +113,7 @@
                         <p>🕌 Qur’an and reflection sessions</p>
                         <p>🎓 Hands-on learning experiences to develop essential life skills</p>
                         <p>Spots are limited, so secure your child’s place today!</p>
-                        <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSe3OP-BS_7CM2AJcQR3cpa0RCZx57HXG1nzapQSiJ18kgMdBA/viewform" target="_blank" class="btn btn-primary">Register Now</a></p>
+                        <script type="text/javascript" src="https://form.jotform.com/jsform/260914786556066"></script>
                     </div>
                 </div>
             </section>

@@ -5,12 +5,12 @@
             @foreach($events as $event)
                 @if($event->status == App\Models\Event::PUBLISHED)
                     <div class="col-lg-6 event-card mb-20">
-                        <div class="card h-100">
+                        <div class="card">
                             <div class="positon-relative">
-                                <div class="card-img">
+                                <div>
                                     <a href="{{ route('landing.event.detail',$event->slug) }}">
                                         <img src="{{ !empty($event->image_url) ? $event->image_url : asset('front_landing/images/events-1.png') }}"
-                                             class="card-img-top object-fit-cover" alt="card">
+                                             class="w-100 h-100 card-img-top event-card-image object-fit-cover" alt="card">
                                     </a>
                                 </div>
                                 <div class="small-btn d-flex flex-column justify-content-center align-items-center">
@@ -47,6 +47,15 @@
                                 <p class="text-dark fs-16 fw-5">
                                     {{ strlen( $event->description ) > 100 ? substr($event->description,0, 200).'.....': $event->description }}
                                 </p>
+
+                                @if(!empty($event->event_organizer_website))
+                                    <div class="mt-2">
+                                        <i class="fa-solid fa-globe text-primary me-2"></i>
+                                        <a href="{{ $event->event_organizer_website }}" target="_blank" class="fs-16 fw-5 text-primary">
+                                            Organizer Website
+                                        </a>
+                                    </div>
+                                @endif
 
                             </div>
                         </div>
