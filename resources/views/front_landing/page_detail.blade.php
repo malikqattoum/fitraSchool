@@ -105,7 +105,7 @@
                         <img src="{{ asset('front_landing/images/fitraschool-enroll.jpeg') }}" style="width: 800px">
                     </div>
                     <div class="row">
-                        <h4 class="text-center">🌟 Registration Now Open for Fitra School 2025-2026!🌟</h4>
+                        <h4 class="text-center">🌟 Registration Now Open for Fitra School 2026-2027!🌟</h4>
                         <p>We are excited to announce that registration for the upcoming academic year is now open! Fitra School provides a nurturing and engaging environment where students thrive academically, spiritually, and socially.</p>
                         <h5>💡 Why Fitra School?</h5>
                         <p>✨ Strong focus on character development and Islamic values</p>
